@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `My agent asked me for a reference letter after finishing one task: it wants a promotion to a job I haven't invented yet.`;
+  `My agent asked me for a reference letter after finishing one task: it seeks a promotion to a job I haven't invented yet.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
